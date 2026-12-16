@@ -1,6 +1,6 @@
 # Chat with your PDFs (RAG)
 Live demo:https://rag-pdf-chatbot-9xne7293ehmmdwmn6hbrhz.streamlit.app/
-
+![Demo](Screenshot%202026-12-16%20140449.png)
 Ask questions about your PDF notes and get answers with page-level sources.
 
 ## How it works
