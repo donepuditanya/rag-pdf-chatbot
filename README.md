@@ -1,4 +1,7 @@
 # Chat with your PDFs (RAG)
+
+> **Now available as an AI agent skill:** [PDF QA Citations on Agensi](https://www.agensi.io/skills/pdf-qa-citations). A lightweight, fully local version of this project that lets agents like Claude Code, Codex and Cursor answer questions from your PDFs with page-level citations.
+
 Live demo: https://rag-pdf-chatbot-9xne7293ehmmdwmn6hbrhz.streamlit.app/
 
 ![Demo](demo.png)
